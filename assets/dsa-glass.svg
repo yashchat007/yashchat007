@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="86" viewBox="0 0 880 86" fill="none">
+  <defs>
+    <linearGradient id="dsaBg" x1="0" y1="0" x2="0" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17171B" />
+      <stop offset="50%" stop-color="#101013" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <linearGradient id="dsaSpec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+    </linearGradient>
+    <linearGradient id="curveSilver" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#71717A" stop-opacity="0.2" />
+      <stop offset="60%" stop-color="#E4E4E7" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .num {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      fill: #FAFAFA;
+    }
+    .lbl {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      fill: #8E8E98;
+    }
+    @keyframes trace {
+      0% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.35; }
+    }
+    .curve {
+      stroke-dasharray: 180;
+      animation: trace 4.2s ease-in-out infinite alternate;
+    }
+    .dot { animation: pulse 2.2s ease-in-out infinite; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="85" rx="12" fill="url(#dsaBg)" stroke="#27272A" stroke-width="1" />
+  <line x1="24" y1="1" x2="856" y2="1" stroke="url(#dsaSpec)" stroke-width="1" />
+
+  <!-- Stat 1 -->
+  <text x="32" y="38" class="num">2,000+</text>
+  <text x="32" y="60" class="lbl">Problems Solved</text>
+  <line x1="186" y1="22" x2="186" y2="64" stroke="#27272A" stroke-width="1" />
+
+  <!-- Stat 2 -->
+  <text x="216" y="38" class="num">Knight · 1,863</text>
+  <text x="216" y="60" class="lbl">LeetCode · Top 5.99%</text>
+  <line x1="416" y1="22" x2="416" y2="64" stroke="#27272A" stroke-width="1" />
+
+  <!-- Stat 3 -->
+  <text x="446" y="38" class="num">Hall of Fame</text>
+  <text x="446" y="60" class="lbl">takeUforward · CF Pupil 1,287</text>
+
+  <!-- Minimal monochrome O(log n) curve on the right -->
+  <line x1="680" y1="62" x2="846" y2="62" stroke="#27272A" stroke-width="1" />
+  <path d="M 684 60 Q 726 30, 842 22" stroke="#27272A" stroke-width="1.2" fill="none" />
+  <path d="M 684 60 Q 726 30, 842 22" stroke="url(#curveSilver)" stroke-width="1.6" stroke-linecap="round" fill="none" class="curve" />
+  <circle cx="842" cy="22" r="2.8" fill="#FAFAFA" class="dot" />
+  <text x="846" y="75" font-size="9.5" fill="#71717A" text-anchor="end" class="lbl">O(log n)</text>
+</svg>
