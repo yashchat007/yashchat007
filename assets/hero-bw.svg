@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" fill="none">
+  <defs>
+    <radialGradient id="spot" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="edgeTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="879" height="239" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      letter-spacing: -1.2px;
+      fill: #FFFFFF;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 400;
+      fill: #A3A3A3;
+    }
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      fill: #D4D4D4;
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pulseNode {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.35; r: 2.5; }
+    }
+    @keyframes scan {
+      0% { transform: translateX(-160px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+    .ring-outer { transform-origin: 685px 120px; animation: spinCW 22s linear infinite; }
+    .ring-mid   { transform-origin: 685px 120px; animation: spinCCW 14s linear infinite; }
+    .ring-inner { transform-origin: 685px 120px; animation: spinCW 9s linear infinite; }
+    .node-pulse { animation: pulseNode 2.4s ease-in-out infinite; }
+    .scan-line  { animation: scan 5.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="880" height="240" fill="#050505" />
+    <rect width="880" height="240" fill="url(#spot)" />
+    <rect x="0" y="0" width="160" height="1.5" fill="#FFFFFF" class="scan-line" />
+
+    <!-- Left Typography -->
+    <rect x="44" y="44" width="6" height="6" rx="3" fill="#FFFFFF" />
+    <text x="58" y="51" class="tag">SOFTWARE ENGINEER · BUILDER</text>
+
+    <text x="44" y="122" class="name">Yash Chaturvedi</text>
+    <text x="44" y="154" class="role">Systems &amp; Developer Tools · ex-SWE Intern @ DRDO HQ</text>
+
+    <line x1="44" y1="184" x2="480" y2="184" stroke="#262626" stroke-width="1" />
+    <text x="44" y="208" class="tag" fill="#737373">CSE ’29 · MUJ  /  2,000+ DSA  /  GURUGRAM, IN</text>
+
+    <!-- Right Kinetic Orbital Graph (Pure B&W) -->
+    <!-- Outer dashed orbit -->
+    <g class="ring-outer">
+      <circle cx="685" cy="120" r="88" stroke="#262626" stroke-width="1" stroke-dasharray="6 6" />
+      <circle cx="773" cy="120" r="4" fill="#FFFFFF" />
+      <circle cx="597" cy="120" r="3" fill="#737373" />
+    </g>
+
+    <!-- Middle solid/dashed orbit -->
+    <g class="ring-mid">
+      <circle cx="685" cy="120" r="60" stroke="#404040" stroke-width="1.2" stroke-dasharray="28 14" />
+      <circle cx="685" cy="60" r="4.5" fill="#FFFFFF" />
+      <circle cx="685" cy="180" r="3" fill="#A3A3A3" />
+      <line x1="685" y1="60" x2="737" y2="150" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+    </g>
+
+    <!-- Inner geometric core -->
+    <g class="ring-inner">
+      <circle cx="685" cy="120" r="32" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="10 8" />
+      <polygon points="685,96 706,132 664,132" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2" fill="none" />
+    </g>
+
+    <!-- Center core node -->
+    <circle cx="685" cy="120" r="4" fill="#FFFFFF" class="node-pulse" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="239" rx="14" fill="none" stroke="#262626" stroke-width="1" />
+  <line x1="36" y1="1" x2="844" y2="1" stroke="url(#edgeTop)" stroke-width="1" />
+</svg>

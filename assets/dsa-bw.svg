@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" fill="none">
+  <defs>
+    <linearGradient id="dEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .num {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      fill: #FFFFFF;
+    }
+    .lbl {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      fill: #8A8A8A;
+    }
+    @keyframes trace {
+      0% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes barPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .curve { stroke-dasharray: 180; animation: trace 3.5s ease-in-out infinite alternate; }
+    .b1 { animation: barPulse 2.0s ease-in-out 0.0s infinite; }
+    .b2 { animation: barPulse 2.0s ease-in-out 0.3s infinite; }
+    .b3 { animation: barPulse 2.0s ease-in-out 0.6s infinite; }
+    .b4 { animation: barPulse 2.0s ease-in-out 0.9s infinite; }
+    .b5 { animation: barPulse 2.0s ease-in-out 1.2s infinite; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="103" rx="14" fill="#050505" stroke="#262626" stroke-width="1" />
+  <line x1="36" y1="1" x2="844" y2="1" stroke="url(#dEdge)" stroke-width="1" />
+
+  <!-- Stat 1 -->
+  <text x="36" y="48" class="num">2,000+</text>
+  <text x="36" y="70" class="lbl">PROBLEMS SOLVED</text>
+  <line x1="196" y1="26" x2="196" y2="78" stroke="#262626" stroke-width="1" />
+
+  <!-- Stat 2 -->
+  <text x="226" y="48" class="num">Knight · 1,863</text>
+  <text x="226" y="70" class="lbl">LEETCODE · TOP 5.99%</text>
+  <line x1="432" y1="26" x2="432" y2="78" stroke="#262626" stroke-width="1" />
+
+  <!-- Stat 3 -->
+  <text x="462" y="48" class="num">Hall of Fame</text>
+  <text x="462" y="70" class="lbl">TAKEUFORWARD · CF PUPIL 1,287</text>
+
+  <!-- Animated B&W Telemetry Bars + O(log n) curve -->
+  <rect x="700" y="54" width="6" height="16" rx="2" fill="#FFFFFF" class="b1" />
+  <rect x="714" y="44" width="6" height="26" rx="2" fill="#FFFFFF" class="b2" />
+  <rect x="728" y="36" width="6" height="34" rx="2" fill="#FFFFFF" class="b3" />
+  <rect x="742" y="28" width="6" height="42" rx="2" fill="#FFFFFF" class="b4" />
+  <rect x="756" y="22" width="6" height="48" rx="2" fill="#FFFFFF" class="b5" />
+
+  <path d="M 780 68 Q 802 36, 844 26" stroke="#262626" stroke-width="1.5" fill="none" />
+  <path d="M 780 68 Q 802 36, 844 26" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" class="curve" />
+  <circle cx="844" cy="26" r="3.5" fill="#FFFFFF" />
+  <text x="846" y="84" font-size="9.5" text-anchor="end" class="lbl">O(log n)</text>
+</svg>

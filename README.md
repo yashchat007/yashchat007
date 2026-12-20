@@ -1,11 +1,11 @@
 <a href="https://yash-chaturvedi-portfolio.vercel.app/">
-  <img src="./assets/banner-slate.png" alt="Yash Chaturvedi — Software Engineer · Systems & Developer Tools · ex-DRDO HQ" width="100%" />
+  <img src="./assets/hero-bw.svg" alt="Yash Chaturvedi — Software Engineer · Systems & Developer Tools · ex-DRDO HQ" width="100%" />
 </a>
 
 <br />
 
 <a href="https://yash-chaturvedi-portfolio.vercel.app/">
-  <img src="./assets/pillars-slate.svg" alt="01 Systems · 02 Full-Stack · 03 Agentic Dev" width="100%" />
+  <img src="./assets/bento-bw.svg" alt="01 Systems · 02 Full-Stack · 03 Agentic Dev" width="100%" />
 </a>
 
 ### 01 · Flagship Build
@@ -65,7 +65,7 @@
 ### 03 · Problem Solving
 
 <a href="https://leetcode.com/u/Oru388f3ta">
-  <img src="./assets/dsa-slate.svg" alt="2,000+ Solved · LeetCode Knight 1,863 · takeUforward Hall of Fame" width="100%" />
+  <img src="./assets/dsa-bw.svg" alt="2,000+ Solved · LeetCode Knight 1,863 · takeUforward Hall of Fame" width="100%" />
 </a>
 
 ---

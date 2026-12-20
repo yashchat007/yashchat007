@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" fill="none">
+  <defs>
+    <linearGradient id="bEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06" />
+    </linearGradient>
+    <clipPath id="tickerClip">
+      <rect x="16" y="102" width="848" height="32" rx="6" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: 1.4px;
+      fill: #8A8A8A;
+    }
+    .val {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+      fill: #FFFFFF;
+    }
+    .tick {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      fill: #D4D4D4;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-620px); }
+    }
+    .marquee-track { animation: marquee 16s linear infinite; }
+  </style>
+
+  <!-- Outer true-black frame -->
+  <rect x="0.5" y="0.5" width="879" height="147" rx="14" fill="#050505" stroke="#262626" stroke-width="1" />
+  <line x1="36" y1="1" x2="844" y2="1" stroke="url(#bEdge)" stroke-width="1" />
+
+  <!-- Asymmetric Bento Row: 310px | 260px | 258px -->
+  <!-- Tile 1 (Inverted High-Contrast White Card!) -->
+  <rect x="16" y="16" width="308" height="74" rx="10" fill="#FFFFFF" />
+  <text x="34" y="42" class="meta" fill="#525252">01 · CORE SYSTEMS</text>
+  <text x="34" y="68" class="val" fill="#050505">C++20 · Python · Linux</text>
+
+  <!-- Tile 2 (Deep Black Card) -->
+  <rect x="336" y="16" width="260" height="74" rx="10" fill="#0D0D0D" stroke="#2A2A2A" stroke-width="1" />
+  <text x="354" y="42" class="meta">02 · FULL-STACK</text>
+  <text x="354" y="68" class="val">TypeScript · React · Redis</text>
+
+  <!-- Tile 3 (Deep Black Card) -->
+  <rect x="608" y="16" width="256" height="74" rx="10" fill="#0D0D0D" stroke="#2A2A2A" stroke-width="1" />
+  <text x="626" y="42" class="meta">03 · AGENTIC DEV</text>
+  <text x="626" y="68" class="val">Multi-Agent Workflows</text>
+
+  <!-- Live Gliding Stack Marquee -->
+  <rect x="16" y="102" width="848" height="32" rx="6" fill="#0B0B0B" stroke="#222222" stroke-width="1" />
+  <g clip-path="url(#tickerClip)">
+    <g class="marquee-track">
+      <text x="28" y="122" class="tick">C++20  ·  PYTHON  ·  TYPESCRIPT  ·  JAVA  ·  SQL  ·  REACT  ·  NEXT.JS  ·  EXPRESS  ·  POSTGRESQL  ·  REDIS  ·  DOCKER  ·  LINUX  ·  </text>
+      <text x="648" y="122" class="tick">C++20  ·  PYTHON  ·  TYPESCRIPT  ·  JAVA  ·  SQL  ·  REACT  ·  NEXT.JS  ·  EXPRESS  ·  POSTGRESQL  ·  REDIS  ·  DOCKER  ·  LINUX  ·  </text>
+    </g>
+  </g>
+</svg>
