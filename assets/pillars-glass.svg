@@ -26,24 +26,19 @@
   </defs>
 
   <style>
-    .idx {
+    .meta {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 500;
-      letter-spacing: 0.8px;
+      letter-spacing: 1.2px;
       fill: #A1A1AA;
     }
-    .title {
+    .primary {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      font-size: 11.5px;
+      font-size: 13px;
       font-weight: 600;
-      letter-spacing: 1.4px;
+      letter-spacing: -0.1px;
       fill: #FAFAFA;
-    }
-    .sub {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 10.5px;
-      fill: #8E8E98;
     }
     @keyframes sheen {
       0% { transform: translateX(-180px) skewX(-24deg); opacity: 0; }
@@ -67,8 +62,8 @@
   </g>
   <rect x="16" y="16" width="272" height="72" rx="8" fill="none" stroke="#2E2E34" stroke-width="1" />
   <line x1="28" y1="16.5" x2="276" y2="16.5" stroke="url(#specularEdge)" stroke-width="1" />
-  <text x="36" y="45"><tspan class="idx">01</tspan><tspan class="title"> · SYSTEMS</tspan></text>
-  <text x="36" y="67" class="sub">C++20 · Python · Linux</text>
+  <text x="36" y="42" class="meta">01 · SYSTEMS</text>
+  <text x="36" y="66" class="primary">C++20 · Python · Linux</text>
 
   <!-- Card 02: FULL-STACK -->
   <g clip-path="url(#c2)">
@@ -77,8 +72,8 @@
   </g>
   <rect x="304" y="16" width="272" height="72" rx="8" fill="none" stroke="#2E2E34" stroke-width="1" />
   <line x1="316" y1="16.5" x2="564" y2="16.5" stroke="url(#specularEdge)" stroke-width="1" />
-  <text x="324" y="45"><tspan class="idx">02</tspan><tspan class="title"> · FULL-STACK</tspan></text>
-  <text x="324" y="67" class="sub">TypeScript · React · Redis</text>
+  <text x="324" y="42" class="meta">02 · FULL-STACK</text>
+  <text x="324" y="66" class="primary">TypeScript · React · Redis</text>
 
   <!-- Card 03: AGENTIC DEV -->
   <g clip-path="url(#c3)">
@@ -87,6 +82,6 @@
   </g>
   <rect x="592" y="16" width="272" height="72" rx="8" fill="none" stroke="#2E2E34" stroke-width="1" />
   <line x1="604" y1="16.5" x2="852" y2="16.5" stroke="url(#specularEdge)" stroke-width="1" />
-  <text x="612" y="45"><tspan class="idx">03</tspan><tspan class="title"> · AGENTIC DEV</tspan></text>
-  <text x="612" y="67" class="sub">Multi-Agent Workflows · Context Eng.</text>
+  <text x="612" y="42" class="meta">03 · AGENTIC DEV</text>
+  <text x="612" y="66" class="primary">Multi-Agent Workflows · Context</text>
 </svg>

@@ -4,17 +4,27 @@
 
 <br />
 
-<img src="./assets/pillars-glass.svg" alt="01 Systems · 02 Full-Stack · 03 Agentic Dev" width="100%" />
-
-### 01 · Flagship Build — [StepCraft](https://github.com/yashchat007/stepcraft)
-
-<a href="https://stepcraft-omega.vercel.app/">
-  <img src="./assets/stepcraft-demo.gif" alt="StepCraft — Zero-Instrumentation C++20 DSA Execution & State Visualizer" width="100%" />
+<a href="https://yash-chaturvedi-portfolio.vercel.app/">
+  <img src="./assets/pillars-glass.svg" alt="01 Systems · 02 Full-Stack · 03 Agentic Dev" width="100%" />
 </a>
 
-> Zero-instrumentation **C++20** DSA execution & state visualizer powered by real `g++` compilation—auto-bound 1D/2D pointers, `prev → cur` variable diffs, and playback scrubbing. · **[Live Demo](https://stepcraft-omega.vercel.app/)** · **[Repository](https://github.com/yashchat007/stepcraft)**
+### 01 · Flagship Build
 
----
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <a href="https://stepcraft-omega.vercel.app/">
+        <img src="./assets/stepcraft-demo.gif" alt="StepCraft — Zero-Instrumentation C++20 DSA Execution & State Visualizer" width="100%" />
+      </a>
+    </td>
+    <td width="45%" valign="top">
+      <h3><a href="https://github.com/yashchat007/stepcraft">StepCraft</a></h3>
+      <p>Zero-instrumentation <strong>C++20</strong> DSA execution &amp; state visualizer powered by real <code>g++</code> compilation—auto-bound 1D/2D pointers, <code>prev → cur</code> variable diffs, and playback scrubbing.</p>
+      <p><code>C++20</code> · <code>TypeScript</code> · <code>React</code> · <code>Express</code></p>
+      <p><strong><a href="https://stepcraft-omega.vercel.app/">Live Demo →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/yashchat007/stepcraft">Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ### 02 · Selected Systems
 
@@ -52,14 +62,10 @@
 
 * **[Gesture Control](https://github.com/yashchat007/gesture-control)** — Hands-free webcam desktop control with MediaPipe, OpenCV, One Euro smoothing, and PyWin32 multi-monitor mapping.
 
----
-
 ### 03 · Problem Solving
 
-<img src="./assets/dsa-glass.svg" alt="2,000+ Solved · LeetCode Knight 1,863 · takeUforward Hall of Fame" width="100%" />
-
 <a href="https://leetcode.com/u/Oru388f3ta">
-  <img src="./cards/heatmap.svg" width="100%" alt="LeetCode 52-week submission heatmap" />
+  <img src="./assets/dsa-glass.svg" alt="2,000+ Solved · LeetCode Knight 1,863 · takeUforward Hall of Fame" width="100%" />
 </a>
 
 ---
