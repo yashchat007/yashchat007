@@ -1,28 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" fill="none">
   <defs>
-    <linearGradient id="glassSurface" x1="0" y1="0" x2="0" y2="104" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#141417" />
-      <stop offset="100%" stop-color="#09090B" />
-    </linearGradient>
-    <linearGradient id="cardGlass" x1="0" y1="16" x2="0" y2="88" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1C1C21" stop-opacity="0.92" />
-      <stop offset="45%" stop-color="#121215" stop-opacity="0.96" />
-      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="1" />
+    <radialGradient id="ambientGlow" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="55%" stop-color="#18181B" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="cardGlass" x1="0" y1="20" x2="0" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222228" stop-opacity="0.95" />
+      <stop offset="38%" stop-color="#151519" stop-opacity="0.97" />
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="1" />
     </linearGradient>
     <linearGradient id="specularEdge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04" />
-      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.28" />
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
     </linearGradient>
     <linearGradient id="glossSweep" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.075" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.09" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="c1"><rect x="16" y="16" width="272" height="72" rx="8" /></clipPath>
-    <clipPath id="c2"><rect x="304" y="16" width="272" height="72" rx="8" /></clipPath>
-    <clipPath id="c3"><rect x="592" y="16" width="272" height="72" rx="8" /></clipPath>
+    <filter id="cardDepth" x="-10%" y="-20%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.72" />
+    </filter>
+    <clipPath id="c1"><rect x="20" y="20" width="266" height="78" rx="10" /></clipPath>
+    <clipPath id="c2"><rect x="307" y="20" width="266" height="78" rx="10" /></clipPath>
+    <clipPath id="c3"><rect x="594" y="20" width="266" height="78" rx="10" /></clipPath>
   </defs>
 
   <style>
@@ -30,14 +34,14 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 10px;
       font-weight: 500;
-      letter-spacing: 1.2px;
+      letter-spacing: 1.3px;
       fill: #A1A1AA;
     }
     .primary {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 600;
-      letter-spacing: -0.1px;
+      letter-spacing: -0.15px;
       fill: #FAFAFA;
     }
     @keyframes sheen {
@@ -51,37 +55,44 @@
     .g3 { animation: sheen 6.5s ease-in-out 4.2s infinite; }
   </style>
 
-  <!-- Outer obsidian frame -->
-  <rect x="0.5" y="0.5" width="879" height="103" rx="12" fill="url(#glassSurface)" stroke="#27272A" stroke-width="1" />
-  <line x1="24" y1="1" x2="856" y2="1" stroke="url(#specularEdge)" stroke-width="1" />
+  <!-- Deep obsidian recessed stage with top ambient light -->
+  <rect x="0.5" y="0.5" width="879" height="119" rx="14" fill="#08080A" stroke="#27272A" stroke-width="1" />
+  <rect x="1" y="1" width="878" height="118" rx="13.5" fill="url(#ambientGlow)" />
+  <line x1="32" y1="1" x2="848" y2="1" stroke="url(#specularEdge)" stroke-width="1" />
 
-  <!-- Card 01: SYSTEMS -->
-  <g clip-path="url(#c1)">
-    <rect x="16" y="16" width="272" height="72" rx="8" fill="url(#cardGlass)" />
-    <rect x="16" y="16" width="96" height="72" fill="url(#glossSweep)" class="g1" />
+  <!-- Elevated Card 01 -->
+  <g filter="url(#cardDepth)">
+    <g clip-path="url(#c1)">
+      <rect x="20" y="20" width="266" height="78" rx="10" fill="url(#cardGlass)" />
+      <rect x="20" y="20" width="96" height="78" fill="url(#glossSweep)" class="g1" />
+    </g>
+    <rect x="20" y="20" width="266" height="78" rx="10" fill="none" stroke="#32323A" stroke-width="1" />
+    <line x1="34" y1="20.5" x2="272" y2="20.5" stroke="url(#specularEdge)" stroke-width="1" />
   </g>
-  <rect x="16" y="16" width="272" height="72" rx="8" fill="none" stroke="#2E2E34" stroke-width="1" />
-  <line x1="28" y1="16.5" x2="276" y2="16.5" stroke="url(#specularEdge)" stroke-width="1" />
-  <text x="36" y="42" class="meta">01 · SYSTEMS</text>
-  <text x="36" y="66" class="primary">C++20 · Python · Linux</text>
+  <text x="40" y="48" class="meta">01 · SYSTEMS</text>
+  <text x="40" y="73" class="primary">C++20 · Python · Linux</text>
 
-  <!-- Card 02: FULL-STACK -->
-  <g clip-path="url(#c2)">
-    <rect x="304" y="16" width="272" height="72" rx="8" fill="url(#cardGlass)" />
-    <rect x="304" y="16" width="96" height="72" fill="url(#glossSweep)" class="g2" />
+  <!-- Elevated Card 02 -->
+  <g filter="url(#cardDepth)">
+    <g clip-path="url(#c2)">
+      <rect x="307" y="20" width="266" height="78" rx="10" fill="url(#cardGlass)" />
+      <rect x="307" y="20" width="96" height="78" fill="url(#glossSweep)" class="g2" />
+    </g>
+    <rect x="307" y="20" width="266" height="78" rx="10" fill="none" stroke="#32323A" stroke-width="1" />
+    <line x1="321" y1="20.5" x2="559" y2="20.5" stroke="url(#specularEdge)" stroke-width="1" />
   </g>
-  <rect x="304" y="16" width="272" height="72" rx="8" fill="none" stroke="#2E2E34" stroke-width="1" />
-  <line x1="316" y1="16.5" x2="564" y2="16.5" stroke="url(#specularEdge)" stroke-width="1" />
-  <text x="324" y="42" class="meta">02 · FULL-STACK</text>
-  <text x="324" y="66" class="primary">TypeScript · React · Redis</text>
+  <text x="327" y="48" class="meta">02 · FULL-STACK</text>
+  <text x="327" y="73" class="primary">TypeScript · React · Redis</text>
 
-  <!-- Card 03: AGENTIC DEV -->
-  <g clip-path="url(#c3)">
-    <rect x="592" y="16" width="272" height="72" rx="8" fill="url(#cardGlass)" />
-    <rect x="592" y="16" width="96" height="72" fill="url(#glossSweep)" class="g3" />
+  <!-- Elevated Card 03 -->
+  <g filter="url(#cardDepth)">
+    <g clip-path="url(#c3)">
+      <rect x="594" y="20" width="266" height="78" rx="10" fill="url(#cardGlass)" />
+      <rect x="594" y="20" width="96" height="78" fill="url(#glossSweep)" class="g3" />
+    </g>
+    <rect x="594" y="20" width="266" height="78" rx="10" fill="none" stroke="#32323A" stroke-width="1" />
+    <line x1="608" y1="20.5" x2="846" y2="20.5" stroke="url(#specularEdge)" stroke-width="1" />
   </g>
-  <rect x="592" y="16" width="272" height="72" rx="8" fill="none" stroke="#2E2E34" stroke-width="1" />
-  <line x1="604" y1="16.5" x2="852" y2="16.5" stroke="url(#specularEdge)" stroke-width="1" />
-  <text x="612" y="42" class="meta">03 · AGENTIC DEV</text>
-  <text x="612" y="66" class="primary">Multi-Agent Workflows · Context</text>
+  <text x="614" y="48" class="meta">03 · AGENTIC DEV</text>
+  <text x="614" y="73" class="primary">Multi-Agent Workflows · Context</text>
 </svg>
