@@ -8,9 +8,22 @@
   <img src="./assets/bento-bw-v2.svg" alt="01 Systems · 02 Full-Stack · 03 Agentic Dev" width="100%" />
 </a>
 
-### 01 · Flagship Build
+### 01 · Flagship Builds
 
 <table>
+  <tr>
+    <td width="55%" valign="middle">
+      <a href="https://solaris-mk7.vercel.app">
+        <img src="./assets/solaris-demo.gif" alt="SOLARIS — 3D Aerial Flight Shooter" width="100%" />
+      </a>
+    </td>
+    <td width="45%" valign="top">
+      <h3><a href="https://github.com/yashchat007/solaris-mk7">SOLARIS</a></h3>
+      <p>Fast-paced <strong>3D aerial flight shooter</strong> playable directly in the browser—golden-hour river metropolis with selective HDR bloom, 3-tier suit evolution (<code>MK-VII → MK-IX → MK-XII</code>), Assault Carrier boss fights, and a zero-asset procedural Web Audio engine.</p>
+      <p><code>TypeScript</code> · <code>Three.js</code> · <code>Vite</code> · <code>Web Audio</code></p>
+      <p><strong><a href="https://solaris-mk7.vercel.app">Play Live →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/yashchat007/solaris-mk7">Repository</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="55%" valign="middle">
       <a href="https://stepcraft-omega.vercel.app/">
