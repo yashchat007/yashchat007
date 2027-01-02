@@ -13,6 +13,19 @@
 <table>
   <tr>
     <td width="55%" valign="middle">
+      <a href="https://pustak-saathi.apps.grok.bot">
+        <img src="./assets/pustaksathi-demo.gif" alt="Pustak Saathi — Multilingual Read-Along & Recall Book Companion" width="100%" />
+      </a>
+    </td>
+    <td width="45%" valign="top">
+      <h3><a href="https://github.com/yashchat007/pustak-saathi">Pustak Saathi</a></h3>
+      <p>Multilingual <strong>read-along &amp; active recall</strong> book companion across 10 Indian languages—sentence-synced Bulbul narration, one-click page translation, voice/text Q&amp;A with citations, and spoken chapter retelling &amp; quizzes.</p>
+      <p><code>Next.js</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Sarvam AI</code></p>
+      <p><strong><a href="https://pustak-saathi.apps.grok.bot">Live App →</a></strong> &nbsp;·&nbsp; <a href="https://youtu.be/OgFVZAHZXGs">YouTube Demo</a> &nbsp;·&nbsp; <a href="https://github.com/yashchat007/pustak-saathi">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="55%" valign="middle">
       <a href="https://solaris-mk7.vercel.app">
         <img src="./assets/solaris-demo.gif" alt="SOLARIS — 3D Aerial Flight Shooter" width="100%" />
       </a>
